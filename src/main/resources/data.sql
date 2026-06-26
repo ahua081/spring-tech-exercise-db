@@ -1,0 +1,3 @@
+INSERT INTO CHALLENGE (name) VALUES ('Two Sum');
+INSERT INTO CHALLENGE (name) VALUES ('Binary Search');
+INSERT INTO CHALLENGE (name) VALUES ('FizzBuzz');
